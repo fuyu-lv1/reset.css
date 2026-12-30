@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>reset.css テストページ</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fuyu-lv1/reset.css@1.0.0/reset.css">
+    <style>
+      body {
+        padding: 32px;
+        font-family: sans-serif;
+        color: #1f2937;
+        background: #f8fafc;
+      }
+
+      main {
+        max-width: 960px;
+        margin-inline: auto;
+      }
+
+      section {
+        margin-block: 32px;
+        padding: 24px;
+        border: 1px solid #cbd5e1;
+        border-radius: 12px;
+        background: #fff;
+      }
+
+      h1 {
+        margin-block: 8px 24px;
+        font-size: 32px;
+        font-weight: 700;
+      }
+
+      h2 {
+        margin-block-end: 16px;
+        font-size: 24px;
+        font-weight: 700;
+      }
+
+      h3 {
+        margin-block: 16px 8px;
+        font-size: 20px;
+        font-weight: 700;
+      }
+
+      p {
+        margin-block-end: 12px;
+      }
+
+      ul,
+      ol,
+      menu {
+        margin-block: 12px;
+        padding-inline-start: 24px;
+      }
+
+      ul,
+      menu {
+        list-style: disc;
+      }
+
+      ol {
+        list-style: decimal;
+      }
+
+      a {
+        color: #2563eb;
+        text-decoration: underline;
+      }
+
+      img,
+      svg,
+      video,
+      canvas {
+        margin-block: 12px;
+      }
+
+      input,
+      button,
+      textarea,
+      select {
+        padding: 8px 10px;
+        border: 1px solid #94a3b8;
+        border-radius: 6px;
+      }
+
+      table {
+        width: 100%;
+        border: 1px solid #94a3b8;
+      }
+
+      th,
+      td {
+        padding: 8px 12px;
+        border: 1px solid #cbd5e1;
+      }
+
+      th {
+        background: #e2e8f0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>reset.css テストページ</h1>
+
+      <section>
+        <h2>見出しとテキスト</h2>
+        <h3>見出しレベル3</h3>
+        <h4>見出しレベル4</h4>
+        <h5>見出しレベル5</h5>
+        <h6>見出しレベル6</h6>
+        <p>通常の段落です。<strong>strong</strong>、<em>em</em>、<small>small</small>、<mark>mark</mark>、<code>code</code>、<kbd>kbd</kbd>を含みます。</p>
+        <blockquote>引用文です。</blockquote>
+        <pre><code>const message = "Hello";</code></pre>
+      </section>
+
+      <section>
+        <h2>リストとリンク</h2>
+        <ul>
+          <li>順不同リスト 1</li>
+          <li>順不同リスト 2</li>
+        </ul>
+        <ol>
+          <li>順序付きリスト 1</li>
+          <li>順序付きリスト 2</li>
+        </ol>
+        <menu>
+          <li><a href="#sample-form">サンプルフォームへ</a></li>
+        </menu>
+      </section>
+
+      <section id="sample-form">
+        <h2>フォーム要素</h2>
+        <form>
+          <p>
+            <label for="name">名前</label><br>
+            <input id="name" name="name" type="text" value="山田太郎">
+          </p>
+          <p>
+            <label for="email">メール</label><br>
+            <input id="email" name="email" type="email" placeholder="test@example.com">
+          </p>
+          <p>
+            <label for="choice">選択</label><br>
+            <select id="choice" name="choice">
+              <option>選択肢 1</option>
+              <option>選択肢 2</option>
+            </select>
+          </p>
+          <p>
+            <label for="message">メッセージ</label><br>
+            <textarea id="message" name="message" rows="4">テキストエリアです。</textarea>
+          </p>
+          <p>
+            <label><input type="checkbox" checked> チェックボックス</label>
+            <label><input type="radio" name="radio"> ラジオボタン</label>
+          </p>
+          <p>
+            <button type="button">通常ボタン</button>
+            <button type="submit">送信ボタン</button>
+          </p>
+        </form>
+      </section>
+
+      <section>
+        <h2>テーブル</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>項目</th>
+              <th>値</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>名前</td>
+              <td>テスト</td>
+            </tr>
+            <tr>
+              <td>状態</td>
+              <td>有効</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>画像・メディア・SVG</h2>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3Crect width='320' height='180' fill='%23bfdbfe'/%3E%3Ctext x='160' y='96' text-anchor='middle' font-size='24' fill='%231e3a8a'%3Eサンプル画像%3C/text%3E%3C/svg%3E" alt="サンプル画像">
+        <svg width="160" height="80" viewBox="0 0 160 80" role="img" aria-label="サンプルSVG">
+          <rect width="160" height="80" rx="8"></rect>
+          <text x="80" y="46" text-anchor="middle" fill="white">SVG</text>
+        </svg>
+        <canvas width="160" height="80" aria-label="サンプルCanvas"></canvas>
+        <address>東京都サンプル区1-2-3</address>
+        <span hidden>非表示要素のテスト</span>
+      </section>
+    </main>
+  </body>
+</html>
